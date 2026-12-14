@@ -1,0 +1,3 @@
+name:Tomohiro Hoshi
+favorite_language: java
+goal: GitHubでPRを作れるように
